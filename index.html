@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт-визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#home" onclick="showSection('home')">Главная</a></li>
+                    <li><a href="#about" onclick="showSection('about')">Обо мне</a></li>
+                    <li><a href="#contact" onclick="showSection('contact')">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="section active">
+                <h1>Добро пожаловать!</h1>
+                <p>Меня зовут Иван Иванов</p>
+                <button onclick="showSection('about')">Узнать больше</button>
+            </section>
+
+            <section id="about" class="section">
+                <h2>Обо мне</h2>
+                <p>Я веб-разработчик с опытом работы...</p>
+            </section>
+
+            <section id="contact" class="section">
+                <h2>Контакты</h2>
+                <form id="contactForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Сообщение" required></textarea>
+                    <button type="submit">Отправить</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
